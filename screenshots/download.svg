@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="42" viewBox="0 0 144 42">
+  <title>下载离线版</title>
+  <rect x=".65" y=".65" width="142.7" height="40.7" rx="12.5" fill="#fff1f5" stroke="#ea9fb8" stroke-width="1.3"/>
+  <path d="M26 13V24M21 19.5L26 24.5L31 19.5M18.5 24.5V27.5Q18.5 29 20 29H32Q33.5 29 33.5 27.5V24.5" fill="none" stroke="#ad174b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="26.4" fill="#a91848" font-family="system-ui, 'Microsoft YaHei', sans-serif" font-weight="600" font-size="16">下载离线版</text>
+</svg>
